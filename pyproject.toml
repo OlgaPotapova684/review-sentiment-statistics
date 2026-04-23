@@ -1,0 +1,9 @@
+[project]
+name = "review-sentiment-statistics"
+version = "0.1.0"
+description = "Summarization + sentiment distribution + NER (brands/cities) over list of texts"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["review_sentiment_statistics"]
+

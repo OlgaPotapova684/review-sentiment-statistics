@@ -1,0 +1,8 @@
+python-dotenv>=1.0.0
+huggingface_hub>=0.23.0
+
+# Optional (for local inference; may not be available for your Python version)
+# transformers>=4.41.0
+# torch>=2.2.0
+# sentencepiece>=0.2.0
+# protobuf>=4.25.0
